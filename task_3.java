@@ -8,6 +8,8 @@ public class CheckIsAdultTest {
     this.age = age;
     this.result = result;
   }
+
+
 @Parameterized.Parameters
   public static Object[][] getTextData() {
 	return new Object[][] {
@@ -17,10 +19,12 @@ public class CheckIsAdultTest {
         {21,true}
     };
   }
+
+
 @Test
   public void checkIsAdultWhenAgeThenResult() {
 	Program program = new Program();
     boolean isAdult = program.checkIsAdult(age);
-    assertEquals("Резултат проверки возраста неправильный", result, isAdult);
+    assertEquals("Результат проверки возраста неправильный", result, isAdult);
 	}
 }
